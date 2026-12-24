@@ -50,7 +50,7 @@ LABEL org.opencontainers.image.title="Modaka"
 LABEL org.opencontainers.image.description="Agnostic, touch-first sovereign OKF knowledge engine"
 LABEL org.opencontainers.image.source="https://git.qtrn.io/modaka/app"
 LABEL org.opencontainers.image.licenses="AGPL-3.0-only"
-LABEL org.opencontainers.image.vendor="Quatrain Technologies SAS"
+LABEL org.opencontainers.image.vendor="Quatrain Développement SAS"
 LABEL org.opencontainers.image.authors="Quatrain Developers <developers@quatrain.com>"
 
 # Lean runtime system dependencies:
