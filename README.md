@@ -192,6 +192,6 @@ In progress or planned; not available yet:
 
 ## 📄 License
 
-Copyright © 2026 Quatrain Technologies SAS.
+Copyright © 2026 Quatrain Développement SAS.
 
 This project is licensed under the **AGPL-3.0-only** license. See the [LICENSE](./LICENSE) file for details.
